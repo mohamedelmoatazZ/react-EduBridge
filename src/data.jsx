@@ -35,7 +35,7 @@ export const cardData = [
 export const coursesData = [
   {
     id: 1,
-   img: "/Images/Graphic_designn.jpg",
+   img:  process.env.PUBLIC_URL + "/Images/Graphic_designn.jpg",
     department: "Graphic Design",
     title: "UI & UX Design",
     rating: "4.7",
@@ -49,7 +49,7 @@ export const coursesData = [
   },
   {
     id: 2,
-    img: "/Images/Software Development.jpg",
+    img:  process.env.PUBLIC_URL + "/Images/Software-Development.jpg",
     department: "Software Development",
     title: "Project Design",
     rating: "4.6",
@@ -62,12 +62,12 @@ export const coursesData = [
     lessons: "121 Lessons",
   }, {
     id: 3,
-    img: "/Images/Web development.png",
+    img: process.env.PUBLIC_URL + "/Images/Web development.png",
     department: "Web development",
     title: "HTML & CSS",
     rating: "4.9",
     description:
-      "Build the foundation of web development with our HTML & CSS course! Learn to create stunning, responsive websites from scratch with hands-on projects and practical skills.",
+      "Build the foundation of web development with our HTML & CSS course! Learn to create stunning, responsive websites from scratch with hands-on projects and practical.",
     sales: "288",
     price: "$10.99",
     discount: "$8.99",
@@ -81,7 +81,7 @@ export const ratingData = [
   {
     id: 1,
     stars: "★ ★ ★ ★ ★",
-    img: "/Images/preson1.png",
+    img: process.env.PUBLIC_URL + "/Images/preson1.png",
     description:
       "This course exceeded my expectations! The content was well-organized, the explanations were clear, and the hands-on projects helped me build real-world skills. Highly recommend it to anyone looking to learn!",
     name: "Gamal Mahmoud",
@@ -90,7 +90,7 @@ export const ratingData = [
   {
     id: 2,
     stars: "★ ★ ★ ★ ★",
-    img: "/Images/person2.png",
+    img: process.env.PUBLIC_URL + "/Images/person2.png",
     description:
       "This course exceeded my expectations! The content was well-organized, the explanations were clear, and the hands-on projects helped me build real-world skills. Highly recommend it to anyone looking to learn!",
     name: "Omar Mohamed",
@@ -99,7 +99,7 @@ export const ratingData = [
   {
     id: 3,
     stars: "★ ★ ★ ★ ★",
-    img: "/Images/person3.png",
+    img: process.env.PUBLIC_URL + "/Images/person3.png",
     description:
       "This course exceeded my expectations! The content was well-organized, the explanations were clear, and the hands-on projects helped me build real-world skills. Highly recommend it to anyone looking to learn!",
     name: "Islam Tarek",
